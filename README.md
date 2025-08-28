@@ -14,10 +14,12 @@ This project is a modern animated website built using **React**, **Tailwind CSS*
 - Smooth animations powered by GSAP.
 - Fast development and easy customization with Tailwind CSS.
 - Modular and clean React components.
-
+## live project
+(https://animatedwebsitegsap.onrender.com/)
 ## Getting Started
 
 1. **Clone this repository:**
    ```bash
    git clone https://github.com/Abhishekkmsharmawebdev/animatedwebsitegsap.git
    cd animatedwebsitegsap
+
